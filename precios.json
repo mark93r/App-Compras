@@ -1,12 +1,5 @@
 [
   {
-    "store": "Aldi",
-    "product": "Trozos de atún en aceite de girasol",
-    "price": 1.49,
-    "unit": "",
-    "search_term": "aceite de girasol"
-  },
-  {
     "store": "Mercadona",
     "product": "Aceite de girasol refinado 0,2º Hacendado",
     "price": 1.85,
@@ -42,6 +35,13 @@
     "search_term": "aceite de girasol"
   },
   {
+    "store": "Aldi",
+    "product": "Atún en aceite de girasol",
+    "price": 2.19,
+    "unit": "",
+    "search_term": "aceite de girasol"
+  },
+  {
     "store": "Bonarea",
     "product": "Aceite de girasol alto oleico",
     "price": 2.25,
@@ -49,23 +49,9 @@
     "search_term": "aceite de girasol"
   },
   {
-    "store": "Carrefour",
-    "product": "Aceite de girasol Koipe Sol 1 l.",
-    "price": 2.75,
-    "unit": "",
-    "search_term": "aceite de girasol"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Aceite refinado de girasol Coosol 1 l.",
-    "price": 3.19,
-    "unit": "",
-    "search_term": "aceite de girasol"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Aceite de girasol Koipe Fritos 1 l.",
-    "price": 3.29,
+    "store": "Lidl",
+    "product": "Perfumador floral para ropa",
+    "price": 2.25,
     "unit": "",
     "search_term": "aceite de girasol"
   },
@@ -91,13 +77,6 @@
     "search_term": "aceite de girasol"
   },
   {
-    "store": "Lidl",
-    "product": "Limón ecológico",
-    "price": 1.69,
-    "unit": "",
-    "search_term": "aceite de oliva virgen extra"
-  },
-  {
     "store": "Bonarea",
     "product": "Aceite de oliva virgen extra Coosur",
     "price": 1.99,
@@ -106,8 +85,15 @@
   },
   {
     "store": "Lidl",
-    "product": "Patata ecológica",
-    "price": 2.69,
+    "product": "Chorizo ibérico extra",
+    "price": 2.79,
+    "unit": "",
+    "search_term": "aceite de oliva virgen extra"
+  },
+  {
+    "store": "Lidl",
+    "product": "Cerveza especial",
+    "price": 3.99,
     "unit": "",
     "search_term": "aceite de oliva virgen extra"
   },
@@ -121,7 +107,7 @@
   {
     "store": "Ahorramas",
     "product": "Aceite oliva virgen extra Alipende 1l",
-    "price": 4.1,
+    "price": 4.0,
     "unit": "",
     "search_term": "aceite de oliva virgen extra"
   },
@@ -133,20 +119,6 @@
     "search_term": "aceite de oliva virgen extra"
   },
   {
-    "store": "Aldi",
-    "product": "Aceite de oliva virgen extra primera cosecha",
-    "price": 5.79,
-    "unit": "",
-    "search_term": "aceite de oliva virgen extra"
-  },
-  {
-    "store": "Bonarea",
-    "product": "Aceite de oliva Virgen Extra Pons Arbequina",
-    "price": 6.79,
-    "unit": "",
-    "search_term": "aceite de oliva virgen extra"
-  },
-  {
     "store": "Carrefour",
     "product": "Aceite de oliva virgen extra Maestros de Hojiblanca 1 l.",
     "price": 7.39,
@@ -154,16 +126,16 @@
     "search_term": "aceite de oliva virgen extra"
   },
   {
-    "store": "Aldi",
-    "product": "Aceite de oliva virgen extra",
-    "price": 11.25,
+    "store": "Bonarea",
+    "product": "Aceite de oliva virgen extra Germanor arbequina",
+    "price": 7.45,
     "unit": "",
     "search_term": "aceite de oliva virgen extra"
   },
   {
-    "store": "Lidl",
-    "product": "Vaqueros Super Skinny para mujer",
-    "price": 11.99,
+    "store": "Aldi",
+    "product": "Aceite de oliva virgen extra",
+    "price": 11.25,
     "unit": "",
     "search_term": "aceite de oliva virgen extra"
   },
@@ -178,6 +150,13 @@
     "store": "Bonarea",
     "product": "Aceite de oliva virgen extra",
     "price": 14.95,
+    "unit": "",
+    "search_term": "aceite de oliva virgen extra"
+  },
+  {
+    "store": "Lidl",
+    "product": "Aceite oliva virgen extra",
+    "price": 18.95,
     "unit": "",
     "search_term": "aceite de oliva virgen extra"
   },
@@ -303,7 +282,14 @@
   {
     "store": "Carrefour",
     "product": "Agua mineral Solán de Cabras natural 5 l.",
-    "price": 2.95,
+    "price": 2.79,
+    "unit": "",
+    "search_term": "agua mineral"
+  },
+  {
+    "store": "Lidl",
+    "product": "Aguacate malla",
+    "price": 3.49,
     "unit": "",
     "search_term": "agua mineral"
   },
@@ -324,7 +310,14 @@
   {
     "store": "Mercadona",
     "product": "Agua mineral grande Bezoya",
-    "price": 4.5,
+    "price": 4.62,
+    "unit": "",
+    "search_term": "agua mineral"
+  },
+  {
+    "store": "Lidl",
+    "product": "Water Wow",
+    "price": 4.99,
     "unit": "",
     "search_term": "agua mineral"
   },
@@ -332,27 +325,6 @@
     "store": "Mercadona",
     "product": "Agua mineral grande Solán de Cabras",
     "price": 5.1,
-    "unit": "",
-    "search_term": "agua mineral"
-  },
-  {
-    "store": "Lidl",
-    "product": "Hervidor de agua »SWKK 3000 D1« (blanca)",
-    "price": 14.99,
-    "unit": "",
-    "search_term": "agua mineral"
-  },
-  {
-    "store": "Lidl",
-    "product": "Hervidor de agua »SWKW 3000 A1«, con estructura de panal.",
-    "price": 17.99,
-    "unit": "",
-    "search_term": "agua mineral"
-  },
-  {
-    "store": "Lidl",
-    "product": "Russell Hobbs Hervidor de agua 2400 W 1,7 L (rojo)",
-    "price": 22.99,
     "unit": "",
     "search_term": "agua mineral"
   },
@@ -385,23 +357,9 @@
     "search_term": "arroz largo"
   },
   {
-    "store": "Carrefour",
-    "product": "Arroz largo vaporizado Carrefour Classic 1 kg.",
-    "price": 1.46,
-    "unit": "",
-    "search_term": "arroz largo"
-  },
-  {
     "store": "Mercadona",
     "product": "Arroz integral largo Hacendado",
     "price": 1.65,
-    "unit": "",
-    "search_term": "arroz largo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Cebolla rosada",
-    "price": 1.79,
     "unit": "",
     "search_term": "arroz largo"
   },
@@ -413,23 +371,16 @@
     "search_term": "arroz largo"
   },
   {
-    "store": "Carrefour",
-    "product": "Arroz vaporizado largo Brillante 1 kg.",
-    "price": 1.99,
+    "store": "Bonarea",
+    "product": "Arroz basmati",
+    "price": 2.19,
     "unit": "",
     "search_term": "arroz largo"
   },
   {
     "store": "Lidl",
-    "product": "Tomate rama granel",
-    "price": 1.99,
-    "unit": "",
-    "search_term": "arroz largo"
-  },
-  {
-    "store": "Bonarea",
-    "product": "Arroz basmati",
-    "price": 2.19,
+    "product": "Tomate rosa",
+    "price": 3.29,
     "unit": "",
     "search_term": "arroz largo"
   },
@@ -441,9 +392,16 @@
     "search_term": "arroz largo"
   },
   {
-    "store": "Aldi",
-    "product": "Arroz redondo",
-    "price": 1.09,
+    "store": "Lidl",
+    "product": "Vestido largo con estampado de cachemir para mujer",
+    "price": 11.99,
+    "unit": "",
+    "search_term": "arroz largo"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Arroz redondo integral para microondas Classic Carrefour sin gluten pack de 2 unidades de 125 g.",
+    "price": 0.99,
     "unit": "",
     "search_term": "arroz redondo"
   },
@@ -457,13 +415,6 @@
   {
     "store": "Mercadona",
     "product": "Arroz redondo Hacendado",
-    "price": 1.15,
-    "unit": "",
-    "search_term": "arroz redondo"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Arroz largo categoria 1 Carrefour Classic´ 1 kg.",
     "price": 1.15,
     "unit": "",
     "search_term": "arroz redondo"
@@ -533,8 +484,8 @@
   },
   {
     "store": "Lidl",
-    "product": "Arroz negro",
-    "price": 2.59,
+    "product": "Arroz 3 delicias",
+    "price": 2.19,
     "unit": "",
     "search_term": "arroz redondo"
   },
@@ -548,14 +499,7 @@
   {
     "store": "Lidl",
     "product": "Redondo de cerdo",
-    "price": 7.99,
-    "unit": "",
-    "search_term": "arroz redondo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Redondo de vacuno Angus ",
-    "price": 12.49,
+    "price": 8.99,
     "unit": "",
     "search_term": "arroz redondo"
   },
@@ -588,9 +532,9 @@
     "search_term": "atún al natural"
   },
   {
-    "store": "Lidl",
-    "product": "Plátano ecológico",
-    "price": 3.25,
+    "store": "Carrefour",
+    "product": "Atún claro al natural contenido reducido en sal Classic Carrefour pack de 3 latas de 56 g.",
+    "price": 3.09,
     "unit": "",
     "search_term": "atún al natural"
   },
@@ -598,6 +542,20 @@
     "store": "Mercadona",
     "product": "Salmón al natural Hacendado",
     "price": 3.55,
+    "unit": "",
+    "search_term": "atún al natural"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Atún claro al natural Classic Carrefour pack de 3 latas de 112 g.",
+    "price": 3.75,
+    "unit": "",
+    "search_term": "atún al natural"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Atún claro al natural Classic Carrefour pack de 6 latas de 56 g.",
+    "price": 3.95,
     "unit": "",
     "search_term": "atún al natural"
   },
@@ -616,18 +574,11 @@
     "search_term": "atún al natural"
   },
   {
-    "store": "Bonarea",
-    "product": "Atún Migas migas Mar de Arrullo en aceite de girasol",
-    "price": 6.75,
+    "store": "Lidl",
+    "product": "Gambón salvaje",
+    "price": 9.99,
     "unit": "",
     "search_term": "atún al natural"
-  },
-  {
-    "store": "Lidl",
-    "product": "Bacon cocido ahumado",
-    "price": 1.45,
-    "unit": "",
-    "search_term": "atún en aceite"
   },
   {
     "store": "Aldi",
@@ -637,8 +588,22 @@
     "search_term": "atún en aceite"
   },
   {
+    "store": "Lidl",
+    "product": "Pechuga cocida de pollo",
+    "price": 2.69,
+    "unit": "",
+    "search_term": "atún en aceite"
+  },
+  {
     "store": "Bonarea",
     "product": "Atún claro bajo en sal en aceite de oliva paq 3 u.",
+    "price": 2.79,
+    "unit": "",
+    "search_term": "atún en aceite"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Atún claro en aceite de oliva Classic Carrefour pack de 3 latas de 52 g.",
     "price": 2.79,
     "unit": "",
     "search_term": "atún en aceite"
@@ -651,16 +616,23 @@
     "search_term": "atún en aceite"
   },
   {
-    "store": "Ahorramas",
-    "product": "Atún claro Alipende pack 6 al natural",
-    "price": 4.2,
+    "store": "Lidl",
+    "product": "Atún claro natural",
+    "price": 2.99,
     "unit": "",
     "search_term": "atún en aceite"
   },
   {
-    "store": "Bonarea",
-    "product": "Atún claro con aceite de oliva paq. de 6 u.",
-    "price": 4.89,
+    "store": "Carrefour",
+    "product": "Atún claro en aceite de girasol Carrefour pack de 6 latas de 52 g.",
+    "price": 3.75,
+    "unit": "",
+    "search_term": "atún en aceite"
+  },
+  {
+    "store": "Ahorramas",
+    "product": "Atún claro Alipende pack 6 al natural",
+    "price": 4.2,
     "unit": "",
     "search_term": "atún en aceite"
   },
@@ -686,18 +658,18 @@
     "search_term": "atún en aceite"
   },
   {
+    "store": "Carrefour",
+    "product": "Atún en aceite de oliva virgen extra ecológico Carrefour pack de 6 latas de 52 g.",
+    "price": 7.15,
+    "unit": "",
+    "search_term": "atún en aceite"
+  },
+  {
     "store": "Mercadona",
     "product": "Atún en aceite de oliva Hacendado",
     "price": 7.7,
     "unit": "",
     "search_term": "atún en aceite"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Azúcar blanco Carrefour Classic 1 kg.",
-    "price": 0.89,
-    "unit": "",
-    "search_term": "azúcar blanco"
   },
   {
     "store": "Mercadona",
@@ -749,6 +721,13 @@
     "search_term": "azúcar blanco"
   },
   {
+    "store": "Carrefour",
+    "product": "Azúcar blanco en terrones Azucarera 500 g.",
+    "price": 1.46,
+    "unit": "",
+    "search_term": "azúcar blanco"
+  },
+  {
     "store": "Bonarea",
     "product": "Azúcar blanco Sucrebo stick bote 50 u. X 7 g.",
     "price": 1.5,
@@ -759,6 +738,13 @@
     "store": "Mercadona",
     "product": "Azúcar blanco en sobres Hacendado",
     "price": 1.55,
+    "unit": "",
+    "search_term": "azúcar blanco"
+  },
+  {
+    "store": "Lidl",
+    "product": "Col blanca",
+    "price": 1.59,
     "unit": "",
     "search_term": "azúcar blanco"
   },
@@ -777,8 +763,22 @@
     "search_term": "azúcar blanco"
   },
   {
+    "store": "Lidl",
+    "product": "Bebida de avena con calcio",
+    "price": 3.99,
+    "unit": "",
+    "search_term": "azúcar blanco"
+  },
+  {
     "store": "Ahorramas",
     "product": "Preparado de carne picada de pollo 500g",
+    "price": 2.99,
+    "unit": "",
+    "search_term": "carne picada"
+  },
+  {
+    "store": "Ahorramas",
+    "product": "Carne picada de cerdo burger meat El Pozo 800g aprox",
     "price": 3.99,
     "unit": "",
     "search_term": "carne picada"
@@ -791,16 +791,30 @@
     "search_term": "carne picada"
   },
   {
-    "store": "Bonarea",
-    "product": "Carne picada de cerdo",
-    "price": 4.87,
+    "store": "Carrefour",
+    "product": "Preparado de carne picada de cerdo ibérico Carrefour El Mercado 400 g",
+    "price": 4.39,
     "unit": "",
     "search_term": "carne picada"
   },
   {
-    "store": "Ahorramas",
-    "product": "Carne picada de cerdo burger meat El Pozo 800g aprox",
-    "price": 4.99,
+    "store": "Aldi",
+    "product": "Burger estilo New York",
+    "price": 4.59,
+    "unit": "",
+    "search_term": "carne picada"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Carne picada de cerdo",
+    "price": 4.95,
+    "unit": "",
+    "search_term": "carne picada"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Preparado de carne picada de vacuno Carrefour el Mercado 500 g",
+    "price": 5.39,
     "unit": "",
     "search_term": "carne picada"
   },
@@ -812,16 +826,30 @@
     "search_term": "carne picada"
   },
   {
-    "store": "Bonarea",
-    "product": "Carne picada de vacuno",
-    "price": 7.56,
+    "store": "Ahorramas",
+    "product": "Burguer meat de Angus Miguel Vergara pack 2 de 160g",
+    "price": 5.99,
+    "unit": "",
+    "search_term": "carne picada"
+  },
+  {
+    "store": "Lidl",
+    "product": "Burger meat mixta",
+    "price": 6.49,
     "unit": "",
     "search_term": "carne picada"
   },
   {
     "store": "Aldi",
     "product": "Redondo de cerdo relleno",
-    "price": 7.99,
+    "price": 6.79,
+    "unit": "",
+    "search_term": "carne picada"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Carne picada de vacuno",
+    "price": 7.43,
     "unit": "",
     "search_term": "carne picada"
   },
@@ -833,23 +861,16 @@
     "search_term": "carne picada"
   },
   {
+    "store": "Carrefour",
+    "product": "Preparado de carne picada de vacuno Carrefour el Mercado 900 g",
+    "price": 9.35,
+    "unit": "",
+    "search_term": "carne picada"
+  },
+  {
     "store": "Lidl",
     "product": "Picadora de carne compacta, incl. accesorio para galletas.",
     "price": 9.99,
-    "unit": "",
-    "search_term": "carne picada"
-  },
-  {
-    "store": "Lidl",
-    "product": "Picadora »SMZ 260 L5«",
-    "price": 9.99,
-    "unit": "",
-    "search_term": "carne picada"
-  },
-  {
-    "store": "Ahorramas",
-    "product": "LOTE de 4 unidades de Burguer meat de vacuno 150g/ud",
-    "price": 11.96,
     "unit": "",
     "search_term": "carne picada"
   },
@@ -870,13 +891,13 @@
   {
     "store": "Carrefour",
     "product": "Cebolla roja Carrefour 500 g",
-    "price": 1.39,
+    "price": 1.29,
     "unit": "",
     "search_term": "cebollas"
   },
   {
-    "store": "Lidl",
-    "product": "Cebolla malla 1 kg",
+    "store": "Ahorramas",
+    "product": "Cebolla Buti 1k",
     "price": 1.39,
     "unit": "",
     "search_term": "cebollas"
@@ -884,7 +905,7 @@
   {
     "store": "Carrefour",
     "product": "Cebolla Carrefour 1 kg",
-    "price": 1.45,
+    "price": 1.49,
     "unit": "",
     "search_term": "cebollas"
   },
@@ -892,13 +913,6 @@
     "store": "Mercadona",
     "product": "Cebollas",
     "price": 1.5,
-    "unit": "",
-    "search_term": "cebollas"
-  },
-  {
-    "store": "Ahorramas",
-    "product": "Cebolla Buti 1k",
-    "price": 1.69,
     "unit": "",
     "search_term": "cebollas"
   },
@@ -931,8 +945,8 @@
     "search_term": "cebollas"
   },
   {
-    "store": "Carrefour",
-    "product": "Cebolla granel Carrefour 1 kg aprox",
+    "store": "Lidl",
+    "product": "Cebolla malla 2kg",
     "price": 2.59,
     "unit": "",
     "search_term": "cebollas"
@@ -948,6 +962,13 @@
     "store": "Bonarea",
     "product": "Cebolla malla",
     "price": 2.9,
+    "unit": "",
+    "search_term": "cebollas"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Cebolla Carrefour 2 kg",
+    "price": 3.9,
     "unit": "",
     "search_term": "cebollas"
   },
@@ -981,8 +1002,15 @@
   },
   {
     "store": "Carrefour",
-    "product": "Cerveza Mahou 5 estrellas la velada del año lata 33 cl. ",
-    "price": 0.91,
+    "product": "Cerveza Carrefour Lager botella 1 l.",
+    "price": 0.89,
+    "unit": "",
+    "search_term": "cerveza"
+  },
+  {
+    "store": "Aldi",
+    "product": "Cerveza especial",
+    "price": 0.89,
     "unit": "",
     "search_term": "cerveza"
   },
@@ -994,9 +1022,9 @@
     "search_term": "cerveza"
   },
   {
-    "store": "Mercadona",
-    "product": "Cerveza Suave Steinburg",
-    "price": 3.12,
+    "store": "Lidl",
+    "product": "Cerveza suave",
+    "price": 1.99,
     "unit": "",
     "search_term": "cerveza"
   },
@@ -1004,6 +1032,20 @@
     "store": "Bonarea",
     "product": "Cerveza 1601 paq. de 6 u. de 33 cl",
     "price": 3.3,
+    "unit": "",
+    "search_term": "cerveza"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Cerveza Radler 1601 con limón paq. de 6 u. de 33 cl",
+    "price": 3.3,
+    "unit": "",
+    "search_term": "cerveza"
+  },
+  {
+    "store": "Lidl",
+    "product": "Cerveza sin alcohol",
+    "price": 3.48,
     "unit": "",
     "search_term": "cerveza"
   },
@@ -1016,22 +1058,8 @@
   },
   {
     "store": "Bonarea",
-    "product": "Cerveza tostada 1601 paq. de 6 u. de 33 cl",
-    "price": 3.72,
-    "unit": "",
-    "search_term": "cerveza"
-  },
-  {
-    "store": "Bonarea",
     "product": "Cerveza clásica 1601 paq. de 6 u. de 50 cl",
     "price": 4.62,
-    "unit": "",
-    "search_term": "cerveza"
-  },
-  {
-    "store": "Aldi",
-    "product": "Pack de cervezas de especialidad",
-    "price": 5.99,
     "unit": "",
     "search_term": "cerveza"
   },
@@ -1045,14 +1073,7 @@
   {
     "store": "Ahorramas",
     "product": "Cerveza rubia Mahou Clásica pack 12 latas 33cl",
-    "price": 9.24,
-    "unit": "",
-    "search_term": "cerveza"
-  },
-  {
-    "store": "Lidl",
-    "product": "Nevera portátil",
-    "price": 11.99,
+    "price": 9.72,
     "unit": "",
     "search_term": "cerveza"
   },
@@ -1067,13 +1088,6 @@
     "store": "Mercadona",
     "product": "Croissant de mantequilla",
     "price": 0.55,
-    "unit": "",
-    "search_term": "croissants"
-  },
-  {
-    "store": "Aldi",
-    "product": "Croissant relleno de crema de cacao y avellanas",
-    "price": 0.65,
     "unit": "",
     "search_term": "croissants"
   },
@@ -1127,16 +1141,16 @@
     "search_term": "croissants"
   },
   {
-    "store": "Mercadona",
-    "product": "Croissant relleno de crema al cacao Hacendado",
-    "price": 1.95,
+    "store": "Aldi",
+    "product": "Croissants rellenos de crema de cacao y avellanas",
+    "price": 1.89,
     "unit": "",
     "search_term": "croissants"
   },
   {
-    "store": "Lidl",
-    "product": "Pizza de pollo",
-    "price": 2.09,
+    "store": "Mercadona",
+    "product": "Croissant relleno de crema al cacao Hacendado",
+    "price": 1.95,
     "unit": "",
     "search_term": "croissants"
   },
@@ -1183,16 +1197,23 @@
     "search_term": "detergente ropa"
   },
   {
-    "store": "Carrefour",
-    "product": "Detergente a mano lana y ropa delicada Expert Carrefour 30 lavados.",
-    "price": 2.35,
+    "store": "Aldi",
+    "product": "Detergente líquido colonia",
+    "price": 2.89,
     "unit": "",
     "search_term": "detergente ropa"
   },
   {
-    "store": "Aldi",
-    "product": "Detergente líquido colonia",
-    "price": 3.39,
+    "store": "Carrefour",
+    "product": "Detergente líquido marsella y flores de naranjo Essential Carrefour 44 lavados.",
+    "price": 3.09,
+    "unit": "",
+    "search_term": "detergente ropa"
+  },
+  {
+    "store": "Mercadona",
+    "product": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
+    "price": 3.5,
     "unit": "",
     "search_term": "detergente ropa"
   },
@@ -1204,9 +1225,16 @@
     "search_term": "detergente ropa"
   },
   {
-    "store": "Mercadona",
-    "product": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
-    "price": 3.5,
+    "store": "Lidl",
+    "product": "Detergente Marsella líquido",
+    "price": 3.79,
+    "unit": "",
+    "search_term": "detergente ropa"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Detergente líquido Oro ropa color",
+    "price": 3.99,
     "unit": "",
     "search_term": "detergente ropa"
   },
@@ -1220,7 +1248,7 @@
   {
     "store": "Carrefour",
     "product": "Detergente líquido para ropa de bebé sin alérgenos Norit 32 lavados.",
-    "price": 4.35,
+    "price": 4.25,
     "unit": "",
     "search_term": "detergente ropa"
   },
@@ -1274,9 +1302,9 @@
     "search_term": "detergente ropa"
   },
   {
-    "store": "Bonarea",
-    "product": "Elena maleta detergente ropa blanca y de color",
-    "price": 13.78,
+    "store": "Lidl",
+    "product": "Ropa de cama de franela reversible, 150 x 220 cm (Azul)",
+    "price": 12.99,
     "unit": "",
     "search_term": "detergente ropa"
   },
@@ -1288,23 +1316,16 @@
     "search_term": "detergente ropa"
   },
   {
-    "store": "Lidl",
-    "product": "Ropa de cama de franela fina, 240 x 220 cm",
-    "price": 18.99,
-    "unit": "",
-    "search_term": "detergente ropa"
-  },
-  {
-    "store": "Lidl",
-    "product": "Ropa de cama de franela reversible, 240 x 220 cm (abeto)",
-    "price": 20.99,
-    "unit": "",
-    "search_term": "detergente ropa"
-  },
-  {
     "store": "Mercadona",
     "product": "Gel de baño frescor azul Deliplus piel normal",
     "price": 0.95,
+    "unit": "",
+    "search_term": "gel de ducha"
+  },
+  {
+    "store": "Lidl",
+    "product": "Gel de baño",
+    "price": 1.19,
     "unit": "",
     "search_term": "gel de ducha"
   },
@@ -1333,13 +1354,6 @@
     "store": "Mercadona",
     "product": "Gel de baño avena Deliplus piel sensible",
     "price": 1.6,
-    "unit": "",
-    "search_term": "gel de ducha"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Gel de ducha Hidratante Avena Carrefour 500 ml.",
-    "price": 1.65,
     "unit": "",
     "search_term": "gel de ducha"
   },
@@ -1387,6 +1401,13 @@
   },
   {
     "store": "Carrefour",
+    "product": "Gel de ducha hidratante Protector Cuidado Experto Sanex 850 ml.",
+    "price": 3.79,
+    "unit": "",
+    "search_term": "gel de ducha"
+  },
+  {
+    "store": "Carrefour",
     "product": "Gel de ducha hidratante limpieza delicada para una piel suave Dove 720 ml.",
     "price": 3.95,
     "unit": "",
@@ -1408,31 +1429,10 @@
   },
   {
     "store": "Lidl",
-    "product": "Teleducha",
-    "price": 4.0,
-    "unit": "",
-    "search_term": "gel de ducha"
-  },
-  {
-    "store": "Lidl",
-    "product": "Ducha de mano",
-    "price": 4.99,
-    "unit": "",
-    "search_term": "gel de ducha"
-  },
-  {
-    "store": "Lidl",
     "product": "Ducha de mano ahorradora de agua.",
     "price": 6.99,
     "unit": "",
     "search_term": "gel de ducha"
-  },
-  {
-    "store": "Aldi",
-    "product": "Harina de trigo",
-    "price": 0.69,
-    "unit": "",
-    "search_term": "harina de trigo"
   },
   {
     "store": "Mercadona",
@@ -1456,6 +1456,13 @@
     "search_term": "harina de trigo"
   },
   {
+    "store": "Lidl",
+    "product": "Chocolatinas",
+    "price": 0.89,
+    "unit": "",
+    "search_term": "harina de trigo"
+  },
+  {
     "store": "Mercadona",
     "product": "Harina integral de trigo Hacendado",
     "price": 0.9,
@@ -1473,6 +1480,13 @@
     "store": "Bonarea",
     "product": "Harina de fuerza",
     "price": 0.95,
+    "unit": "",
+    "search_term": "harina de trigo"
+  },
+  {
+    "store": "Lidl",
+    "product": "Pan de la abuela",
+    "price": 0.99,
     "unit": "",
     "search_term": "harina de trigo"
   },
@@ -1499,29 +1513,22 @@
   },
   {
     "store": "Lidl",
-    "product": "Tellinas coquinas",
-    "price": 5.99,
+    "product": "Papel higiénico",
+    "price": 3.99,
     "unit": "",
     "search_term": "harina de trigo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Trona »Toto«, evolutiva, con bandeja. (blanca)",
-    "price": 84.99,
-    "unit": "",
-    "search_term": "harina de trigo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Aceitunas negras sin hueso",
-    "price": 0.79,
-    "unit": "",
-    "search_term": "huevos frescos"
   },
   {
     "store": "Bonarea",
     "product": "Huevos de codorniz",
     "price": 0.95,
+    "unit": "",
+    "search_term": "huevos frescos"
+  },
+  {
+    "store": "Lidl",
+    "product": "Croquetas de jamón",
+    "price": 0.99,
     "unit": "",
     "search_term": "huevos frescos"
   },
@@ -1534,8 +1541,8 @@
   },
   {
     "store": "Lidl",
-    "product": "Cebolla ecológica",
-    "price": 1.29,
+    "product": "Hélices vegetales",
+    "price": 1.25,
     "unit": "",
     "search_term": "huevos frescos"
   },
@@ -1575,15 +1582,15 @@
     "search_term": "huevos frescos"
   },
   {
-    "store": "Alcampo",
-    "product": "AUCHAN Huevos de gallinas sueltas en el gallinero clase L y cat. A 12 uds Producto Alcampo.",
-    "price": 3.04,
+    "store": "Ahorramas",
+    "product": "Huevos de gallinas sueltas en el gallinero Alipende 12u \"clase l\"",
+    "price": 3.05,
     "unit": "",
     "search_term": "huevos frescos"
   },
   {
-    "store": "Ahorramas",
-    "product": "Huevos de gallinas sueltas en el gallinero Alipende 12u \"clase l\"",
+    "store": "Alcampo",
+    "product": "AUCHAN Huevos de gallinas sueltas en el gallinero clase L y cat. A 12 uds Producto Alcampo.",
     "price": 3.05,
     "unit": "",
     "search_term": "huevos frescos"
@@ -1638,6 +1645,13 @@
     "search_term": "huevos frescos"
   },
   {
+    "store": "Lidl",
+    "product": "Huevos",
+    "price": 6.19,
+    "unit": "",
+    "search_term": "huevos frescos"
+  },
+  {
     "store": "Alcampo",
     "product": "AUCHAN Huevos de gallinas sueltas en el gallinero clase M y cat. A 30 uds. Producto Alcampo",
     "price": 6.55,
@@ -1667,13 +1681,6 @@
   },
   {
     "store": "Bonarea",
-    "product": "Yogur líquido sabor fresa y plátano",
-    "price": 1.74,
-    "unit": "",
-    "search_term": "lavavajillas líquido"
-  },
-  {
-    "store": "Bonarea",
     "product": "Yogur líquido sabor fresa",
     "price": 1.74,
     "unit": "",
@@ -1681,8 +1688,8 @@
   },
   {
     "store": "Bonarea",
-    "product": "Detergente líquido Freshome piezas delicadas 66 d.",
-    "price": 2.5,
+    "product": "Yogur líquido sabor fresa y plátano",
+    "price": 1.74,
     "unit": "",
     "search_term": "lavavajillas líquido"
   },
@@ -1701,23 +1708,9 @@
     "search_term": "lavavajillas líquido"
   },
   {
-    "store": "Lidl",
-    "product": "Tabla de cortar de bambú (grande)",
-    "price": 3.99,
-    "unit": "",
-    "search_term": "lavavajillas líquido"
-  },
-  {
     "store": "Ahorramas",
     "product": "Lavavajillas en gel Somat 35 lavados Oro",
     "price": 5.4,
-    "unit": "",
-    "search_term": "lavavajillas líquido"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Somat Lavavajilla Líquido,todo En 1, Lima Y Limón, 720ml",
-    "price": 9.94,
     "unit": "",
     "search_term": "lavavajillas líquido"
   },
@@ -1736,6 +1729,13 @@
     "search_term": "lavavajillas líquido"
   },
   {
+    "store": "Carrefour",
+    "product": "Somat Lavavajilla Líquido,todo En 1, Lima Y Limón, 720ml",
+    "price": 14.75,
+    "unit": "",
+    "search_term": "lavavajillas líquido"
+  },
+  {
     "store": "Lidl",
     "product": "Batidora mezcladora recargable",
     "price": 15.99,
@@ -1745,7 +1745,7 @@
   {
     "store": "Lidl",
     "product": "Lavandería de juguete »Rowenta«",
-    "price": 74.99,
+    "price": 59.99,
     "unit": "",
     "search_term": "lavavajillas líquido"
   },
@@ -1778,6 +1778,13 @@
     "search_term": "leche desnatada"
   },
   {
+    "store": "Alcampo",
+    "product": "AUCHAN Leche desnatada de vaca 1 l. Producto Alcampo",
+    "price": 0.81,
+    "unit": "",
+    "search_term": "leche desnatada"
+  },
+  {
     "store": "Aldi",
     "product": "Leche desnatada sin lactosa",
     "price": 0.91,
@@ -1792,44 +1799,44 @@
     "search_term": "leche desnatada"
   },
   {
+    "store": "Carrefour",
+    "product": "Leche desnatada Central Lechera Asturiana brik 1 l.",
+    "price": 1.13,
+    "unit": "",
+    "search_term": "leche desnatada"
+  },
+  {
     "store": "Bonpreu",
-    "product": "ATO Llet desnatada en cartró",
-    "price": 1.09,
+    "product": "LLET NOSTRA Llet desnatada en cartró",
+    "price": 1.19,
+    "unit": "",
+    "search_term": "leche desnatada"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Leche desnatada filtrada con alto contenido de proteínas Carrefour Sensation sin lactosa 1 l.",
+    "price": 1.35,
     "unit": "",
     "search_term": "leche desnatada"
   },
   {
     "store": "Ahorramas",
     "product": "Leche Pascual 1l desnatada",
-    "price": 1.29,
+    "price": 1.35,
     "unit": "",
     "search_term": "leche desnatada"
   },
   {
-    "store": "Bonarea",
-    "product": "Leche desnatada omega 3 Puleva sin lactosa brick",
-    "price": 1.95,
-    "unit": "",
-    "search_term": "leche desnatada"
-  },
-  {
-    "store": "Lidl",
-    "product": "Limón malla",
-    "price": 1.99,
+    "store": "Carrefour",
+    "product": "Leche desnatada Central Lechera Asturiana botella 1,5 l.",
+    "price": 1.73,
     "unit": "",
     "search_term": "leche desnatada"
   },
   {
     "store": "Lidl",
-    "product": "Lata de paté para perro",
-    "price": 1.99,
-    "unit": "",
-    "search_term": "leche desnatada"
-  },
-  {
-    "store": "Lidl",
-    "product": "Café molido descafeinado",
-    "price": 2.15,
+    "product": "Desodorante spray ",
+    "price": 2.39,
     "unit": "",
     "search_term": "leche desnatada"
   },
@@ -1857,7 +1864,7 @@
   {
     "store": "Alcampo",
     "product": "AUCHAN Leche desnatada de vaca 6x 1 l Producto Alcampo.",
-    "price": 4.86,
+    "price": 5.04,
     "unit": "",
     "search_term": "leche desnatada"
   },
@@ -1865,13 +1872,6 @@
     "store": "Mercadona",
     "product": "Leche desnatada sin lactosa Hacendado",
     "price": 5.46,
-    "unit": "",
-    "search_term": "leche desnatada"
-  },
-  {
-    "store": "Alcampo",
-    "product": "CENTRAL LECHERA ASTURIANA Leche de vaca desnatada de origen español 6 x 1l.",
-    "price": 6.3,
     "unit": "",
     "search_term": "leche desnatada"
   },
@@ -1884,10 +1884,10 @@
   },
   {
     "store": "Bonarea",
-    "product": "Leche pasteurizada entera (Mantener refrigerado)",
-    "price": 0.96,
+    "product": "Leche desnatada Pascual paq. de 6 brics",
+    "price": 7.74,
     "unit": "",
-    "search_term": "leche entera"
+    "search_term": "leche desnatada"
   },
   {
     "store": "Bonpreu",
@@ -1933,6 +1933,13 @@
   },
   {
     "store": "Bonarea",
+    "product": "Leche entera paq. 3 u. de 200 ml",
+    "price": 1.07,
+    "unit": "",
+    "search_term": "leche entera"
+  },
+  {
+    "store": "Bonarea",
     "product": "Leche entera sin lactosa paq. 3 u. de 200 ml",
     "price": 1.12,
     "unit": "",
@@ -1956,6 +1963,20 @@
     "store": "Bonarea",
     "product": "Leche entera",
     "price": 1.77,
+    "unit": "",
+    "search_term": "leche entera"
+  },
+  {
+    "store": "Lidl",
+    "product": "Lata de paté para perro",
+    "price": 1.99,
+    "unit": "",
+    "search_term": "leche entera"
+  },
+  {
+    "store": "Lidl",
+    "product": "Lasaña de carne",
+    "price": 3.99,
     "unit": "",
     "search_term": "leche entera"
   },
@@ -1995,6 +2016,13 @@
     "search_term": "leche entera"
   },
   {
+    "store": "Lidl",
+    "product": "Cafetera »CAFFETTIERA«",
+    "price": 12.99,
+    "unit": "",
+    "search_term": "leche entera"
+  },
+  {
     "store": "Aldi",
     "product": "Leche semidesnatada",
     "price": 0.83,
@@ -2011,7 +2039,7 @@
   {
     "store": "Alcampo",
     "product": "AUCHAN Leche semidesnatada de vaca 1 l. Producto Alcampo",
-    "price": 0.83,
+    "price": 0.88,
     "unit": "",
     "search_term": "leche semidesnatada"
   },
@@ -2023,9 +2051,9 @@
     "search_term": "leche semidesnatada"
   },
   {
-    "store": "Ahorramas",
-    "product": "Leche Lauki 1l semidesnatada",
-    "price": 0.99,
+    "store": "Bonarea",
+    "product": "Leche semidesnatada paq. 3 u. de 200 ml",
+    "price": 0.97,
     "unit": "",
     "search_term": "leche semidesnatada"
   },
@@ -2040,6 +2068,27 @@
     "store": "Aldi",
     "product": "Leche semidesnatada ecológica sin lactosa",
     "price": 1.39,
+    "unit": "",
+    "search_term": "leche semidesnatada"
+  },
+  {
+    "store": "Lidl",
+    "product": "Champiñón laminado",
+    "price": 1.55,
+    "unit": "",
+    "search_term": "leche semidesnatada"
+  },
+  {
+    "store": "Ahorramas",
+    "product": "Leche Pascual Semi 1,5l",
+    "price": 1.69,
+    "unit": "",
+    "search_term": "leche semidesnatada"
+  },
+  {
+    "store": "Lidl",
+    "product": "Cerveza tostada",
+    "price": 2.94,
     "unit": "",
     "search_term": "leche semidesnatada"
   },
@@ -2087,13 +2136,6 @@
   },
   {
     "store": "Bonarea",
-    "product": "Leche sin lactosa Semidesnatada paq. de 6 brics",
-    "price": 7.02,
-    "unit": "",
-    "search_term": "leche semidesnatada"
-  },
-  {
-    "store": "Bonarea",
     "product": "Leche semidesnatada Calcio paq. de 6 brics",
     "price": 7.2,
     "unit": "",
@@ -2114,13 +2156,6 @@
     "search_term": "leche semidesnatada"
   },
   {
-    "store": "Carrefour",
-    "product": "Lechuga Iceberg Carrefour El Mercado 250 g",
-    "price": 0.89,
-    "unit": "",
-    "search_term": "lechuga"
-  },
-  {
     "store": "Mercadona",
     "product": "Lechuga Iceberg",
     "price": 0.9,
@@ -2135,13 +2170,6 @@
     "search_term": "lechuga"
   },
   {
-    "store": "Carrefour",
-    "product": "Lechuga iceberg Carrefour 1 ud",
-    "price": 0.95,
-    "unit": "",
-    "search_term": "lechuga"
-  },
-  {
     "store": "Ahorramas",
     "product": "Lechuga iceberg Alipende 250g",
     "price": 0.99,
@@ -2151,7 +2179,14 @@
   {
     "store": "Ahorramas",
     "product": "Lechuga iceberg 450g",
-    "price": 1.19,
+    "price": 1.09,
+    "unit": "",
+    "search_term": "lechuga"
+  },
+  {
+    "store": "Aldi",
+    "product": "Lechuga romana",
+    "price": 1.25,
     "unit": "",
     "search_term": "lechuga"
   },
@@ -2159,13 +2194,6 @@
     "store": "Bonarea",
     "product": "Lechuga iceberg",
     "price": 1.39,
-    "unit": "",
-    "search_term": "lechuga"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Corazones de lechuga romana Carrefour El Mercado 2 uds",
-    "price": 1.75,
     "unit": "",
     "search_term": "lechuga"
   },
@@ -2199,8 +2227,8 @@
   },
   {
     "store": "Lidl",
-    "product": "Postres",
-    "price": 3.99,
+    "product": "Comida de madera",
+    "price": 9.99,
     "unit": "",
     "search_term": "lechuga"
   },
@@ -2215,6 +2243,13 @@
     "store": "Bonarea",
     "product": "Alubia cocida en frasco de cristal",
     "price": 0.7,
+    "unit": "",
+    "search_term": "legumbres cocidas"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Alubias cocidas categoría extra Classic Carrefour 400 g.",
+    "price": 0.72,
     "unit": "",
     "search_term": "legumbres cocidas"
   },
@@ -2261,9 +2296,23 @@
     "search_term": "legumbres cocidas"
   },
   {
+    "store": "Carrefour",
+    "product": "Lentejas cocidas categoría extra Classic Carrefour 400 g.",
+    "price": 0.9,
+    "unit": "",
+    "search_term": "legumbres cocidas"
+  },
+  {
     "store": "Ahorramas",
     "product": "Lenteja cocida Alipende 400g",
     "price": 0.9,
+    "unit": "",
+    "search_term": "legumbres cocidas"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Garbanzos con verduras cocidas Classic Carrefour 400 g.",
+    "price": 1.25,
     "unit": "",
     "search_term": "legumbres cocidas"
   },
@@ -2276,24 +2325,17 @@
   },
   {
     "store": "Lidl",
-    "product": "Gamba cocida",
-    "price": 3.79,
+    "product": "Nécoras cocidas",
+    "price": 7.69,
     "unit": "",
     "search_term": "legumbres cocidas"
   },
   {
     "store": "Lidl",
-    "product": "Cigalas crudas",
-    "price": 12.99,
+    "product": "Percebes cocidos",
+    "price": 9.79,
     "unit": "",
     "search_term": "legumbres cocidas"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Vinagre de limpieza multiusos Carrefour Essential 1 l.",
-    "price": 0.9,
-    "unit": "",
-    "search_term": "limpiacristales"
   },
   {
     "store": "Aldi",
@@ -2305,13 +2347,6 @@
   {
     "store": "Mercadona",
     "product": "Limpiacristales y multiusos Bosque Verde",
-    "price": 1.1,
-    "unit": "",
-    "search_term": "limpiacristales"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Limpiacristales multiusos Carrefour Expert 1 l.",
     "price": 1.1,
     "unit": "",
     "search_term": "limpiacristales"
@@ -2368,14 +2403,7 @@
   {
     "store": "Lidl",
     "product": "Limpiacristales para baño / Organizador de baño / Dispensador de jabón",
-    "price": 2.69,
-    "unit": "",
-    "search_term": "limpiacristales"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Limpiador desinfectante multiusos eucaliptus Sanytol 750 ml.",
-    "price": 2.95,
+    "price": 2.99,
     "unit": "",
     "search_term": "limpiacristales"
   },
@@ -2394,11 +2422,25 @@
     "search_term": "limpiacristales"
   },
   {
-    "store": "Lidl",
-    "product": "Robot limpiacristales »WINBOT W2 PRO OMNI«",
-    "price": 359.99,
+    "store": "Aldi",
+    "product": "Limpiacristales / Vaporeta",
+    "price": 24.99,
     "unit": "",
     "search_term": "limpiacristales"
+  },
+  {
+    "store": "Lidl",
+    "product": "Robot limpiacristales »WINBOT W2 PRO OMNI«",
+    "price": 388.99,
+    "unit": "",
+    "search_term": "limpiacristales"
+  },
+  {
+    "store": "Lidl",
+    "product": "Lomo embuchado",
+    "price": 1.99,
+    "unit": "",
+    "search_term": "lomo de cerdo"
   },
   {
     "store": "Mercadona",
@@ -2423,35 +2465,28 @@
   },
   {
     "store": "Bonarea",
-    "product": "Cabeza de lomo de cerdo sin hueso fileteada",
-    "price": 3.59,
-    "unit": "",
-    "search_term": "lomo de cerdo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Filete de lomo de cerdo muy jugoso",
-    "price": 3.95,
-    "unit": "",
-    "search_term": "lomo de cerdo"
-  },
-  {
-    "store": "Aldi",
-    "product": "Cabeza de lomo de cerdo",
-    "price": 4.35,
+    "product": "Libritos de lomo de cerdo extra",
+    "price": 4.13,
     "unit": "",
     "search_term": "lomo de cerdo"
   },
   {
     "store": "Bonarea",
     "product": "Cabeza de lomo de cerdo con hueso fileteada",
-    "price": 4.64,
+    "price": 4.57,
     "unit": "",
     "search_term": "lomo de cerdo"
   },
   {
-    "store": "Bonarea",
-    "product": "Lomo caña entero de cerdo extra",
+    "store": "Aldi",
+    "product": "Cinta de lomo de cerdo",
+    "price": 4.72,
+    "unit": "",
+    "search_term": "lomo de cerdo"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Filetes de cinta de lomo de cerdo Carrefour 800 g aprox",
     "price": 4.92,
     "unit": "",
     "search_term": "lomo de cerdo"
@@ -2471,16 +2506,9 @@
     "search_term": "lomo de cerdo"
   },
   {
-    "store": "Carrefour",
-    "product": "Escalopines de lomo de cerdo fresco marinado Extratiernos ElPozo 600 g",
-    "price": 5.59,
-    "unit": "",
-    "search_term": "lomo de cerdo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Lomo bajo",
-    "price": 7.79,
+    "store": "Bonarea",
+    "product": "Libritos de lomo de cerdo empanados",
+    "price": 6.58,
     "unit": "",
     "search_term": "lomo de cerdo"
   },
@@ -2506,16 +2534,9 @@
     "search_term": "lomo de cerdo"
   },
   {
-    "store": "Lidl",
-    "product": "Lomo bajo de vaca madurada",
-    "price": 9.58,
-    "unit": "",
-    "search_term": "lomo de cerdo"
-  },
-  {
     "store": "Bonarea",
     "product": "Magdalenas de chocolate",
-    "price": 1.0,
+    "price": 1.05,
     "unit": "",
     "search_term": "magdalenas"
   },
@@ -2541,13 +2562,6 @@
     "search_term": "magdalenas"
   },
   {
-    "store": "Ahorramas",
-    "product": "Magdalenas Arenas 300g",
-    "price": 1.69,
-    "unit": "",
-    "search_term": "magdalenas"
-  },
-  {
     "store": "Aldi",
     "product": "Magdalenas envasadas",
     "price": 1.92,
@@ -2558,6 +2572,27 @@
     "store": "Mercadona",
     "product": "Magdalenas Hacendado",
     "price": 2.0,
+    "unit": "",
+    "search_term": "magdalenas"
+  },
+  {
+    "store": "Mercadona",
+    "product": "Magdalenas al cacao Hacendado",
+    "price": 2.1,
+    "unit": "",
+    "search_term": "magdalenas"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Magdalena redonda Classic' Carrefour 615 g.",
+    "price": 2.15,
+    "unit": "",
+    "search_term": "magdalenas"
+  },
+  {
+    "store": "Ahorramas",
+    "product": "Magdalenas Alipende 615g Redondas",
+    "price": 2.2,
     "unit": "",
     "search_term": "magdalenas"
   },
@@ -2604,23 +2639,9 @@
     "search_term": "magdalenas"
   },
   {
-    "store": "Mercadona",
-    "product": "Magdalenas con pepitas de chocolate",
-    "price": 3.1,
-    "unit": "",
-    "search_term": "magdalenas"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Magdalenas redondas La Bella Easo 16 ud.",
-    "price": 3.19,
-    "unit": "",
-    "search_term": "magdalenas"
-  },
-  {
     "store": "Lidl",
     "product": "Molde de silicona para 12 magdalenas",
-    "price": 7.99,
+    "price": 9.99,
     "unit": "",
     "search_term": "magdalenas"
   },
@@ -2641,21 +2662,21 @@
   {
     "store": "Mercadona",
     "product": "Manzana Golden",
-    "price": 0.42,
+    "price": 0.4,
     "unit": "",
     "search_term": "manzanas"
   },
   {
     "store": "Lidl",
-    "product": "Manzana Golden",
-    "price": 1.79,
+    "product": "Banana",
+    "price": 1.35,
     "unit": "",
     "search_term": "manzanas"
   },
   {
     "store": "Lidl",
-    "product": "Manzana Granny granel",
-    "price": 1.89,
+    "product": "Obleas de chocolate",
+    "price": 1.99,
     "unit": "",
     "search_term": "manzanas"
   },
@@ -2669,13 +2690,6 @@
   {
     "store": "Mercadona",
     "product": "Manzanas Golden",
-    "price": 2.7,
-    "unit": "",
-    "search_term": "manzanas"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Manzana golden Carrefour 1,5 kg aprox",
     "price": 2.7,
     "unit": "",
     "search_term": "manzanas"
@@ -2702,30 +2716,9 @@
     "search_term": "manzanas"
   },
   {
-    "store": "Carrefour",
-    "product": "Manzana roja 1,5 kg aprox",
-    "price": 3.23,
-    "unit": "",
-    "search_term": "manzanas"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Manzana pink lady a granel 1 kg aprox",
-    "price": 3.29,
-    "unit": "",
-    "search_term": "manzanas"
-  },
-  {
-    "store": "Lidl",
-    "product": "Manzana Golden bolsa 2 kg",
-    "price": 3.29,
-    "unit": "",
-    "search_term": "manzanas"
-  },
-  {
     "store": "Bonarea",
-    "product": "Manzana gala",
-    "price": 3.55,
+    "product": "Manzana golden extra",
+    "price": 3.34,
     "unit": "",
     "search_term": "manzanas"
   },
@@ -2737,6 +2730,13 @@
     "search_term": "manzanas"
   },
   {
+    "store": "Lidl",
+    "product": "Pijamas para bebé pack 2",
+    "price": 5.49,
+    "unit": "",
+    "search_term": "manzanas"
+  },
+  {
     "store": "Bonarea",
     "product": "Sidra Ladrón de Manzanas paq. de 6 u.",
     "price": 6.9,
@@ -2744,29 +2744,22 @@
     "search_term": "manzanas"
   },
   {
-    "store": "Lidl",
-    "product": "Calabaza",
-    "price": 1.79,
-    "unit": "",
-    "search_term": "merluza"
-  },
-  {
-    "store": "Lidl",
-    "product": "Burger de merluza y camarones",
-    "price": 2.29,
-    "unit": "",
-    "search_term": "merluza"
-  },
-  {
     "store": "Bonarea",
     "product": "Medallones de merluza",
-    "price": 2.75,
+    "price": 2.63,
     "unit": "",
     "search_term": "merluza"
   },
   {
     "store": "Lidl",
-    "product": "Medallón de merluza argentina",
+    "product": "Milanesa de pollo rellena de pavo y queso",
+    "price": 3.29,
+    "unit": "",
+    "search_term": "merluza"
+  },
+  {
+    "store": "Lidl",
+    "product": "Cereza",
     "price": 3.59,
     "unit": "",
     "search_term": "merluza"
@@ -2800,16 +2793,16 @@
     "search_term": "merluza"
   },
   {
-    "store": "Aldi",
-    "product": "Varitas de merluza",
+    "store": "Carrefour",
+    "product": "Medallones de merluza Carrefour Extra 480 g",
     "price": 4.25,
     "unit": "",
     "search_term": "merluza"
   },
   {
-    "store": "Carrefour",
-    "product": "Medallones de merluza Carrefour Extra 480 g",
-    "price": 4.55,
+    "store": "Aldi",
+    "product": "Varitas de merluza",
+    "price": 4.29,
     "unit": "",
     "search_term": "merluza"
   },
@@ -2865,16 +2858,9 @@
   {
     "store": "Ahorramas",
     "product": "Merluza por medias o enteras",
-    "price": 18.99,
+    "price": 19.99,
     "unit": "",
     "search_term": "merluza"
-  },
-  {
-    "store": "Bonarea",
-    "product": "Muslo de pollo 65% cereales",
-    "price": 2.27,
-    "unit": "",
-    "search_term": "muslos de pollo"
   },
   {
     "store": "Aldi",
@@ -2892,15 +2878,15 @@
   },
   {
     "store": "Bonarea",
-    "product": "Muslos de pollo amarillo",
-    "price": 3.05,
+    "product": "Muslos de pollo",
+    "price": 3.09,
     "unit": "",
     "search_term": "muslos de pollo"
   },
   {
     "store": "Bonarea",
-    "product": "Muslos de pollo",
-    "price": 3.12,
+    "product": "Muslos de pollo amarillo",
+    "price": 3.16,
     "unit": "",
     "search_term": "muslos de pollo"
   },
@@ -2908,6 +2894,13 @@
     "store": "Mercadona",
     "product": "Mini muslo de pollo 98% La Carloteña asado al horno",
     "price": 3.25,
+    "unit": "",
+    "search_term": "muslos de pollo"
+  },
+  {
+    "store": "Lidl",
+    "product": "Costillas carnosas troceadas",
+    "price": 3.29,
     "unit": "",
     "search_term": "muslos de pollo"
   },
@@ -2920,15 +2913,15 @@
   },
   {
     "store": "Ahorramas",
-    "product": "Traseros de pollo",
+    "product": "LOTE de Pollo: 1Kg de Contramuslos + 1Kg de Jamoncitos",
     "price": 3.99,
     "unit": "",
     "search_term": "muslos de pollo"
   },
   {
-    "store": "Lidl",
-    "product": "Muslo de pato en confit",
-    "price": 5.69,
+    "store": "Bonarea",
+    "product": "Muslo de pollo blanco para brasa",
+    "price": 4.37,
     "unit": "",
     "search_term": "muslos de pollo"
   },
@@ -2948,6 +2941,13 @@
   },
   {
     "store": "Lidl",
+    "product": "Módulo para sofá modular »Vacumo - centro«",
+    "price": 69.99,
+    "unit": "",
+    "search_term": "muslos de pollo"
+  },
+  {
+    "store": "Lidl",
     "product": "Módulo de esquina para sofá, izquierdo",
     "price": 147.99,
     "unit": "",
@@ -2956,21 +2956,14 @@
   {
     "store": "Mercadona",
     "product": "Naranja de mesa",
-    "price": 0.67,
+    "price": 0.6,
     "unit": "",
     "search_term": "naranjas"
   },
   {
     "store": "Lidl",
-    "product": "Naranja mesa",
-    "price": 1.39,
-    "unit": "",
-    "search_term": "naranjas"
-  },
-  {
-    "store": "Aldi",
-    "product": "Naranjas",
-    "price": 2.19,
+    "product": "Naranja nacional malla 3 kg",
+    "price": 0.95,
     "unit": "",
     "search_term": "naranjas"
   },
@@ -2978,13 +2971,6 @@
     "store": "Ahorramas",
     "product": "Naranja Fontestad",
     "price": 2.69,
-    "unit": "",
-    "search_term": "naranjas"
-  },
-  {
-    "store": "Bonarea",
-    "product": "Naranja extra",
-    "price": 2.75,
     "unit": "",
     "search_term": "naranjas"
   },
@@ -3005,7 +2991,21 @@
   {
     "store": "Carrefour",
     "product": "Naranjas de zumo Carrefour El Mercado 3 kg",
+    "price": 4.15,
+    "unit": "",
+    "search_term": "naranjas"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Naranja malla",
     "price": 4.35,
+    "unit": "",
+    "search_term": "naranjas"
+  },
+  {
+    "store": "Mercadona",
+    "product": "Naranjas",
+    "price": 4.75,
     "unit": "",
     "search_term": "naranjas"
   },
@@ -3017,23 +3017,16 @@
     "search_term": "naranjas"
   },
   {
-    "store": "Mercadona",
-    "product": "Naranjas",
-    "price": 5.0,
-    "unit": "",
-    "search_term": "naranjas"
-  },
-  {
     "store": "Carrefour",
-    "product": "Naranjas Carrefour El Mercado bolsa de 5 kg",
-    "price": 5.75,
+    "product": "Naranja de mesa 2 kg",
+    "price": 4.99,
     "unit": "",
     "search_term": "naranjas"
   },
   {
-    "store": "Bonarea",
-    "product": "Naranja malla",
-    "price": 6.2,
+    "store": "Lidl",
+    "product": "Vestido de hombros caídos para mujer",
+    "price": 5.49,
     "unit": "",
     "search_term": "naranjas"
   },
@@ -3041,13 +3034,6 @@
     "store": "Carrefour",
     "product": "Naranjas de mesa Carrefour El Mercado saco de 6 kg",
     "price": 6.35,
-    "unit": "",
-    "search_term": "naranjas"
-  },
-  {
-    "store": "Lidl",
-    "product": "Panettone chocolate y naranja",
-    "price": 8.99,
     "unit": "",
     "search_term": "naranjas"
   },
@@ -3101,16 +3087,16 @@
     "search_term": "pan de barra"
   },
   {
-    "store": "Ahorramas",
-    "product": "Barra de espiga plus 300g",
-    "price": 0.7,
+    "store": "Bonarea",
+    "product": "Barritas de pan Velarte con pipas",
+    "price": 0.75,
     "unit": "",
     "search_term": "pan de barra"
   },
   {
-    "store": "Bonarea",
-    "product": "Barritas de pan Velarte con pipas",
-    "price": 0.75,
+    "store": "Ahorramas",
+    "product": "Barra campesina 240g",
+    "price": 0.95,
     "unit": "",
     "search_term": "pan de barra"
   },
@@ -3130,15 +3116,15 @@
   },
   {
     "store": "Bonarea",
-    "product": "Panecillos de Viena con aceite de oliva 6 u.",
+    "product": "Pan 100% integral",
     "price": 1.0,
     "unit": "",
     "search_term": "pan de barra"
   },
   {
     "store": "Bonarea",
-    "product": "Pan de cristal para tostar",
-    "price": 1.0,
+    "product": "Pan redondo",
+    "price": 1.25,
     "unit": "",
     "search_term": "pan de barra"
   },
@@ -3166,7 +3152,7 @@
   {
     "store": "Lidl",
     "product": "Barra magnética",
-    "price": 6.99,
+    "price": 8.99,
     "unit": "",
     "search_term": "pan de barra"
   },
@@ -3183,6 +3169,13 @@
     "price": 24.99,
     "unit": "",
     "search_term": "pan de barra"
+  },
+  {
+    "store": "Ahorramas",
+    "product": "Pan de molde Alipende 460g blanco",
+    "price": 0.72,
+    "unit": "",
+    "search_term": "pan de molde"
   },
   {
     "store": "Mercadona",
@@ -3262,23 +3255,16 @@
     "search_term": "pan de molde"
   },
   {
+    "store": "Carrefour",
+    "product": "Pan de molde sin corteza Bimbo 500 g.",
+    "price": 2.09,
+    "unit": "",
+    "search_term": "pan de molde"
+  },
+  {
     "store": "Bonarea",
     "product": "Pan de molde 50% centeno con semillas",
     "price": 2.1,
-    "unit": "",
-    "search_term": "pan de molde"
-  },
-  {
-    "store": "Ahorramas",
-    "product": "Pan de molde Bimbo 700g familiar",
-    "price": 2.29,
-    "unit": "",
-    "search_term": "pan de molde"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Pan de molde familiar Bimbo 700 g.",
-    "price": 2.35,
     "unit": "",
     "search_term": "pan de molde"
   },
@@ -3292,21 +3278,21 @@
   {
     "store": "Lidl",
     "product": "Molde de silicona Wunderform M",
-    "price": 11.99,
+    "price": 13.99,
     "unit": "",
     "search_term": "pan de molde"
   },
   {
     "store": "Lidl",
     "product": "Molde desmontable, con base de cristal, 18 cm.",
-    "price": 11.99,
+    "price": 13.99,
     "unit": "",
     "search_term": "pan de molde"
   },
   {
     "store": "Lidl",
-    "product": "Molde para pan de hierro fundido (naranja, Rectangular)",
-    "price": 31.99,
+    "product": "Molde para pan de hierro fundido (rojo, redondo)",
+    "price": 29.99,
     "unit": "",
     "search_term": "pan de molde"
   },
@@ -3369,7 +3355,7 @@
   {
     "store": "Mercadona",
     "product": "Papel higiénico Suave Bosque Verde",
-    "price": 3.7,
+    "price": 3.75,
     "unit": "",
     "search_term": "papel higiénico"
   },
@@ -3397,35 +3383,28 @@
   {
     "store": "Carrefour",
     "product": "Papel higiénico compact doble rollo Carrefour 12 rollos.",
-    "price": 4.59,
+    "price": 4.49,
     "unit": "",
     "search_term": "papel higiénico"
   },
   {
     "store": "Mercadona",
     "product": "Papel higiénico Doble Rollo Bosque Verde",
-    "price": 4.6,
+    "price": 4.7,
     "unit": "",
     "search_term": "papel higiénico"
   },
   {
     "store": "Ahorramas",
     "product": "Papel higiénico Lanta 12 rollos doble rollo",
-    "price": 4.6,
+    "price": 4.7,
     "unit": "",
     "search_term": "papel higiénico"
   },
   {
     "store": "Lidl",
     "product": "Escobilla WC / Caja para pañuelos / Portarrollos de papel higiénico ",
-    "price": 4.99,
-    "unit": "",
-    "search_term": "papel higiénico"
-  },
-  {
-    "store": "Lidl",
-    "product": "Papel higiénico original",
-    "price": 6.99,
+    "price": 5.99,
     "unit": "",
     "search_term": "papel higiénico"
   },
@@ -3454,6 +3433,13 @@
     "store": "Mercadona",
     "product": "Dentífrico Bicarbonato blanqueador Deliplus",
     "price": 1.1,
+    "unit": "",
+    "search_term": "pasta de dientes"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Dentífrico bicarbonato Signal con flúor",
+    "price": 1.7,
     "unit": "",
     "search_term": "pasta de dientes"
   },
@@ -3500,13 +3486,6 @@
     "search_term": "pasta de dientes"
   },
   {
-    "store": "Bonarea",
-    "product": "Vademecum dentífrico anti caries",
-    "price": 2.4,
-    "unit": "",
-    "search_term": "pasta de dientes"
-  },
-  {
     "store": "Mercadona",
     "product": "Dentífrico Pro-Expert Oral-B sabor menta especiada",
     "price": 2.5,
@@ -3522,15 +3501,29 @@
   },
   {
     "store": "Lidl",
-    "product": "Codorniz marinada",
-    "price": 4.49,
+    "product": "Limpiador facial",
+    "price": 14.99,
     "unit": "",
     "search_term": "pasta de dientes"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Pasta espaguetis Carrefour Classic 500 g.",
+    "price": 0.84,
+    "unit": "",
+    "search_term": "pasta espaguetis"
   },
   {
     "store": "Mercadona",
     "product": "Spaghetti fino Hacendado",
     "price": 0.85,
+    "unit": "",
+    "search_term": "pasta espaguetis"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Pasta espaguetis cocción rápida Carrefour Classic 500 g.",
+    "price": 0.89,
     "unit": "",
     "search_term": "pasta espaguetis"
   },
@@ -3551,6 +3544,13 @@
   {
     "store": "Mercadona",
     "product": "Spaghetti integral Hacendado",
+    "price": 1.2,
+    "unit": "",
+    "search_term": "pasta espaguetis"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Pasta espaguetis Carrefour Classic 1 kg.",
     "price": 1.2,
     "unit": "",
     "search_term": "pasta espaguetis"
@@ -3577,13 +3577,6 @@
     "search_term": "pasta espaguetis"
   },
   {
-    "store": "Lidl",
-    "product": "Patata granel",
-    "price": 1.65,
-    "unit": "",
-    "search_term": "pasta espaguetis"
-  },
-  {
     "store": "Ahorramas",
     "product": "Spaghetti Garofalo 500g",
     "price": 1.79,
@@ -3591,16 +3584,16 @@
     "search_term": "pasta espaguetis"
   },
   {
-    "store": "Lidl",
-    "product": "Pasteles de yema",
-    "price": 2.29,
+    "store": "Bonarea",
+    "product": "Pasta spaguetti Gallo sense gluten",
+    "price": 2.45,
     "unit": "",
     "search_term": "pasta espaguetis"
   },
   {
-    "store": "Bonarea",
-    "product": "Pasta spaguetti Gallo sense gluten",
-    "price": 2.45,
+    "store": "Lidl",
+    "product": "Paños de cocina 50 x 70 cm, 2 unidades",
+    "price": 2.99,
     "unit": "",
     "search_term": "pasta espaguetis"
   },
@@ -3622,6 +3615,13 @@
     "store": "Aldi",
     "product": "Espaguetis de soja negra ecológicos",
     "price": 2.99,
+    "unit": "",
+    "search_term": "pasta espaguetis"
+  },
+  {
+    "store": "Lidl",
+    "product": "Olla para espárragos / Olla para espaguetis / Vaporeera ecológica, 3 pzas.",
+    "price": 21.99,
     "unit": "",
     "search_term": "pasta espaguetis"
   },
@@ -3719,7 +3719,14 @@
   {
     "store": "Lidl",
     "product": "Panettone clásico",
-    "price": 9.99,
+    "price": 6.99,
+    "unit": "",
+    "search_term": "pasta macarrones"
+  },
+  {
+    "store": "Lidl",
+    "product": "Cacerola de acero inoxidable, Ø 28 cm. (con revestimiento)",
+    "price": 20.99,
     "unit": "",
     "search_term": "pasta macarrones"
   },
@@ -3731,16 +3738,16 @@
     "search_term": "patatas"
   },
   {
-    "store": "Lidl",
-    "product": "Patata guarnición",
-    "price": 1.49,
+    "store": "Carrefour",
+    "product": "Patata baby al vapor para microondas El Mercado Carrefour bolsa de 400 g",
+    "price": 1.5,
     "unit": "",
     "search_term": "patatas"
   },
   {
-    "store": "Ahorramas",
-    "product": "Patatas fritas churrería Santa Ana 140g",
-    "price": 1.5,
+    "store": "Carrefour",
+    "product": "Patata para guarnición Carrefour El Mercado 1 kg",
+    "price": 1.59,
     "unit": "",
     "search_term": "patatas"
   },
@@ -3759,6 +3766,27 @@
     "search_term": "patatas"
   },
   {
+    "store": "Lidl",
+    "product": "Molde de silicona para freidora de aire (Patatas fritas en molde de silicona)",
+    "price": 2.99,
+    "unit": "",
+    "search_term": "patatas"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Patata lavada para todo uso Carrefour El Mercado 3 kg",
+    "price": 4.19,
+    "unit": "",
+    "search_term": "patatas"
+  },
+  {
+    "store": "Mercadona",
+    "product": "Patatas",
+    "price": 4.3,
+    "unit": "",
+    "search_term": "patatas"
+  },
+  {
     "store": "Bonarea",
     "product": "Patata malla",
     "price": 4.4,
@@ -3766,16 +3794,9 @@
     "search_term": "patatas"
   },
   {
-    "store": "Bonarea",
-    "product": "Patata agria",
-    "price": 4.8,
-    "unit": "",
-    "search_term": "patatas"
-  },
-  {
-    "store": "Mercadona",
-    "product": "Patatas",
-    "price": 5.3,
+    "store": "Ahorramas",
+    "product": "Patata malla 3kg",
+    "price": 4.95,
     "unit": "",
     "search_term": "patatas"
   },
@@ -3787,6 +3808,20 @@
     "search_term": "patatas"
   },
   {
+    "store": "Bonarea",
+    "product": "Patata roja",
+    "price": 5.65,
+    "unit": "",
+    "search_term": "patatas"
+  },
+  {
+    "store": "Lidl",
+    "product": "Cebolla Echalotte",
+    "price": 1.49,
+    "unit": "",
+    "search_term": "pechuga de pollo"
+  },
+  {
     "store": "Mercadona",
     "product": "Pechuga de pollo braseada Hacendado lonchas",
     "price": 2.3,
@@ -3794,23 +3829,16 @@
     "search_term": "pechuga de pollo"
   },
   {
+    "store": "Lidl",
+    "product": "Pechuga de pavo reducida en sal",
+    "price": 2.39,
+    "unit": "",
+    "search_term": "pechuga de pollo"
+  },
+  {
     "store": "Mercadona",
     "product": "Pechuga de pollo 92% Hacendado lonchas",
     "price": 2.85,
-    "unit": "",
-    "search_term": "pechuga de pollo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Pollo Kebab",
-    "price": 2.99,
-    "unit": "",
-    "search_term": "pechuga de pollo"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Pechuga de pollo fileteada marinada a las finas hierbas Coren 400 g aprox",
-    "price": 3.28,
     "unit": "",
     "search_term": "pechuga de pollo"
   },
@@ -3823,15 +3851,22 @@
   },
   {
     "store": "Bonarea",
+    "product": "Filete de pechuga de pollo amarillo",
+    "price": 4.92,
+    "unit": "",
+    "search_term": "pechuga de pollo"
+  },
+  {
+    "store": "Bonarea",
     "product": "Pechuga de pollo amarillo entera",
     "price": 4.95,
     "unit": "",
     "search_term": "pechuga de pollo"
   },
   {
-    "store": "Bonarea",
-    "product": "Pechuga de pollo blanco entera",
-    "price": 5.09,
+    "store": "Ahorramas",
+    "product": "LOTE de Pollo: 1Kg de Pechugas + 1Kg de Alas",
+    "price": 4.99,
     "unit": "",
     "search_term": "pechuga de pollo"
   },
@@ -3844,15 +3879,8 @@
   },
   {
     "store": "Bonarea",
-    "product": "Pechuga de pollo entera 65% cereales",
-    "price": 5.39,
-    "unit": "",
-    "search_term": "pechuga de pollo"
-  },
-  {
-    "store": "Lidl",
-    "product": "Pechuga de pollo fileteada",
-    "price": 5.69,
+    "product": "Pechuga de pollo amarillo fileteada",
+    "price": 5.42,
     "unit": "",
     "search_term": "pechuga de pollo"
   },
@@ -3860,6 +3888,13 @@
     "store": "Mercadona",
     "product": "Pechugas de pollo enteras congeladas",
     "price": 7.32,
+    "unit": "",
+    "search_term": "pechuga de pollo"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Pechuga de pollo Carrefour El Mercado 1,2 kg aprox",
+    "price": 7.43,
     "unit": "",
     "search_term": "pechuga de pollo"
   },
@@ -3878,16 +3913,9 @@
     "search_term": "pechuga de pollo"
   },
   {
-    "store": "Ahorramas",
-    "product": "Pechuga de pollo amarillo Pazo de Pías",
-    "price": 9.99,
-    "unit": "",
-    "search_term": "pechuga de pollo"
-  },
-  {
     "store": "Mercadona",
     "product": "Pera Ercolina",
-    "price": 0.26,
+    "price": 0.29,
     "unit": "",
     "search_term": "peras"
   },
@@ -3899,9 +3927,9 @@
     "search_term": "peras"
   },
   {
-    "store": "Aldi",
-    "product": "Pera",
-    "price": 1.99,
+    "store": "Lidl",
+    "product": "Tomate pera granel",
+    "price": 1.39,
     "unit": "",
     "search_term": "peras"
   },
@@ -3920,16 +3948,23 @@
     "search_term": "peras"
   },
   {
-    "store": "Aldi",
-    "product": "Salsa de peras y mostaza",
-    "price": 2.35,
+    "store": "Lidl",
+    "product": "Pera Conferencia granel",
+    "price": 2.29,
     "unit": "",
     "search_term": "peras"
   },
   {
     "store": "Bonarea",
     "product": "Pera conference extra",
-    "price": 2.64,
+    "price": 2.51,
+    "unit": "",
+    "search_term": "peras"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Manzana golden Carrefour 1,5 kg aprox",
+    "price": 2.63,
     "unit": "",
     "search_term": "peras"
   },
@@ -3949,14 +3984,14 @@
   },
   {
     "store": "Lidl",
-    "product": "Bombilla LED E14/E27 (Vela E14 de 4,2 W, paquete de 3)",
+    "product": "Bombillas LED E14/E27",
     "price": 2.99,
     "unit": "",
     "search_term": "peras"
   },
   {
-    "store": "Lidl",
-    "product": "Tarta de queso cremosa",
+    "store": "Aldi",
+    "product": "Perlas de queso de cabra con fruta",
     "price": 2.99,
     "unit": "",
     "search_term": "peras"
@@ -3965,6 +4000,13 @@
     "store": "Ahorramas",
     "product": "Pera de agua",
     "price": 2.99,
+    "unit": "",
+    "search_term": "peras"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Pera conferencia D.O. Rincón de Soto 4 Uds",
+    "price": 3.45,
     "unit": "",
     "search_term": "peras"
   },
@@ -3978,21 +4020,21 @@
   {
     "store": "Bonarea",
     "product": "Confit de pato con salsa de peras",
-    "price": 5.65,
+    "price": 5.78,
     "unit": "",
     "search_term": "peras"
   },
   {
     "store": "Mercadona",
     "product": "Banana",
-    "price": 0.28,
+    "price": 0.26,
     "unit": "",
     "search_term": "plátanos"
   },
   {
     "store": "Mercadona",
     "product": "Plátano de Canarias IGP",
-    "price": 0.48,
+    "price": 0.47,
     "unit": "",
     "search_term": "plátanos"
   },
@@ -4018,6 +4060,13 @@
     "search_term": "plátanos"
   },
   {
+    "store": "Lidl",
+    "product": "Brócoli",
+    "price": 1.09,
+    "unit": "",
+    "search_term": "plátanos"
+  },
+  {
     "store": "Bonarea",
     "product": "Petit fresa y plátano paq. de 6 u. de 50 g",
     "price": 1.27,
@@ -4032,16 +4081,16 @@
     "search_term": "plátanos"
   },
   {
-    "store": "Lidl",
+    "store": "Bonarea",
     "product": "Plátano de Canarias",
-    "price": 2.79,
+    "price": 2.69,
     "unit": "",
     "search_term": "plátanos"
   },
   {
-    "store": "Carrefour",
-    "product": "Plátano de Canarias IGP bolsa de 900 g aprox",
-    "price": 2.84,
+    "store": "Lidl",
+    "product": "Plátano de Canarias",
+    "price": 2.79,
     "unit": "",
     "search_term": "plátanos"
   },
@@ -4053,9 +4102,9 @@
     "search_term": "plátanos"
   },
   {
-    "store": "Bonarea",
-    "product": "Plátano de Canarias",
-    "price": 2.99,
+    "store": "Ahorramas",
+    "product": "Plátano canario bolsa",
+    "price": 2.95,
     "unit": "",
     "search_term": "plátanos"
   },
@@ -4067,15 +4116,15 @@
     "search_term": "plátanos"
   },
   {
-    "store": "Bonarea",
-    "product": "Plátano macho 2 u.",
-    "price": 3.19,
+    "store": "Carrefour",
+    "product": "Plátano Carrefour 1 kg aprox",
+    "price": 3.15,
     "unit": "",
     "search_term": "plátanos"
   },
   {
-    "store": "Ahorramas",
-    "product": "Plátano canario bolsa",
+    "store": "Bonarea",
+    "product": "Plátano macho 2 u.",
     "price": 3.19,
     "unit": "",
     "search_term": "plátanos"
@@ -4090,16 +4139,9 @@
   {
     "store": "Lidl",
     "product": "Patata para freír",
-    "price": 3.87,
+    "price": 3.47,
     "unit": "",
     "search_term": "plátanos"
-  },
-  {
-    "store": "Mercadona",
-    "product": "Queso curado y cheddar Hacendado en dados",
-    "price": 1.15,
-    "unit": "",
-    "search_term": "queso curado"
   },
   {
     "store": "Aldi",
@@ -4110,8 +4152,8 @@
   },
   {
     "store": "Lidl",
-    "product": "Cuña mezcla curado",
-    "price": 3.35,
+    "product": "Lomo curado de cerdo Duroc",
+    "price": 2.29,
     "unit": "",
     "search_term": "queso curado"
   },
@@ -4126,13 +4168,6 @@
     "store": "Bonpreu",
     "product": "BONPREU Formatge curat",
     "price": 3.49,
-    "unit": "",
-    "search_term": "queso curado"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Queso de oveja curado en cuña Carrefour Classic 250 g.",
-    "price": 3.59,
     "unit": "",
     "search_term": "queso curado"
   },
@@ -4158,13 +4193,6 @@
     "search_term": "queso curado"
   },
   {
-    "store": "Bonpreu",
-    "product": "BONPREU Formatge d'ovella curat",
-    "price": 3.99,
-    "unit": "",
-    "search_term": "queso curado"
-  },
-  {
     "store": "Ahorramas",
     "product": "Queso viejo tostado Cerrato 300g",
     "price": 3.99,
@@ -4181,14 +4209,14 @@
   {
     "store": "Alcampo",
     "product": "SAN VICENTE Queso mezcla curado SAN VIECENTE 375 g.",
-    "price": 4.31,
+    "price": 3.99,
     "unit": "",
     "search_term": "queso curado"
   },
   {
     "store": "Bonarea",
-    "product": "Queso curado cortado",
-    "price": 4.39,
+    "product": "Queso curado de oveja",
+    "price": 4.37,
     "unit": "",
     "search_term": "queso curado"
   },
@@ -4214,9 +4242,9 @@
     "search_term": "queso curado"
   },
   {
-    "store": "Carrefour",
-    "product": "Queso ibérico curado Extra Carrefour cuña cortada 250 g.",
-    "price": 5.15,
+    "store": "Bonpreu",
+    "product": "BONPREU Formatge anyenc",
+    "price": 4.79,
     "unit": "",
     "search_term": "queso curado"
   },
@@ -4228,23 +4256,9 @@
     "search_term": "queso curado"
   },
   {
-    "store": "Carrefour",
-    "product": "Queso de oveja curado Cañada Mayor 250 g.",
-    "price": 6.09,
-    "unit": "",
-    "search_term": "queso curado"
-  },
-  {
-    "store": "Lidl",
-    "product": "Pieza semicurado ",
-    "price": 8.09,
-    "unit": "",
-    "search_term": "queso curado"
-  },
-  {
-    "store": "Lidl",
-    "product": "Media pieza curado ",
-    "price": 9.39,
+    "store": "Mercadona",
+    "product": "Queso curado mezcla con trufa Hacendado",
+    "price": 5.94,
     "unit": "",
     "search_term": "queso curado"
   },
@@ -4257,8 +4271,8 @@
   },
   {
     "store": "Ahorramas",
-    "product": "Queso curado Alipende",
-    "price": 13.5,
+    "product": "Queso de oveja curado en aceite Doña Encarnación",
+    "price": 17.96,
     "unit": "",
     "search_term": "queso curado"
   },
@@ -4340,20 +4354,6 @@
     "search_term": "refresco de cola"
   },
   {
-    "store": "Lidl",
-    "product": "Colas de gambón",
-    "price": 6.19,
-    "unit": "",
-    "search_term": "refresco de cola"
-  },
-  {
-    "store": "Lidl",
-    "product": "Venda tubular refrescante",
-    "price": 9.99,
-    "unit": "",
-    "search_term": "refresco de cola"
-  },
-  {
     "store": "Mercadona",
     "product": "Refresco Coca-Cola zero azúcar",
     "price": 10.8,
@@ -4371,13 +4371,6 @@
     "store": "Ahorramas",
     "product": "Refresco cola Coca-Cola lata 33cl pack 12 zero azúcar",
     "price": 10.8,
-    "unit": "",
-    "search_term": "refresco de cola"
-  },
-  {
-    "store": "Lidl",
-    "product": "Colas de rape",
-    "price": 11.59,
     "unit": "",
     "search_term": "refresco de cola"
   },
@@ -4410,6 +4403,13 @@
     "search_term": "sal fina"
   },
   {
+    "store": "Carrefour",
+    "product": "Sal marina fina Carrefour 250 g.",
+    "price": 0.62,
+    "unit": "",
+    "search_term": "sal fina"
+  },
+  {
     "store": "Ahorramas",
     "product": "Sal Alipende 250g fina de mesa",
     "price": 0.65,
@@ -4425,15 +4425,15 @@
   },
   {
     "store": "Bonarea",
-    "product": "Sal marina Chalupa salero",
-    "price": 1.0,
+    "product": "Sal gruesa Dani con molinillo",
+    "price": 0.98,
     "unit": "",
     "search_term": "sal fina"
   },
   {
-    "store": "Ahorramas",
-    "product": "Pechuga pavo finas lonchas reducido en sal Alipende 200g",
-    "price": 2.22,
+    "store": "Carrefour",
+    "product": "Sal marina fina ecológica Ecocesta 1 kg.",
+    "price": 1.85,
     "unit": "",
     "search_term": "sal fina"
   },
@@ -4441,6 +4441,13 @@
     "store": "Bonarea",
     "product": "Sal en escamas natural pet",
     "price": 2.42,
+    "unit": "",
+    "search_term": "sal fina"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Sal fina rosada del Himalaya Roca 1 kg.",
+    "price": 3.75,
     "unit": "",
     "search_term": "sal fina"
   },
@@ -4467,10 +4474,17 @@
   },
   {
     "store": "Lidl",
-    "product": "Cubo de motricidad Cocina / Cubo de motricidad Banco de trabajo (Cubo de motricidad cocina)",
-    "price": 24.99,
+    "product": "Pares de saleros y pimenteros",
+    "price": 19.99,
     "unit": "",
     "search_term": "sal fina"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Queso fresco burgo sin lactosa 4 u. de 62,5 g",
+    "price": 1.55,
+    "unit": "",
+    "search_term": "salmón fresco"
   },
   {
     "store": "Bonarea",
@@ -4488,13 +4502,6 @@
   },
   {
     "store": "Bonarea",
-    "product": "Queso fresco de vaca",
-    "price": 2.15,
-    "unit": "",
-    "search_term": "salmón fresco"
-  },
-  {
-    "store": "Bonarea",
     "product": "Salmón noruego ahumado",
     "price": 3.65,
     "unit": "",
@@ -4502,8 +4509,8 @@
   },
   {
     "store": "Lidl",
-    "product": "Salpicón de marisco",
-    "price": 4.89,
+    "product": "Jamón de cebo ibérico 50%",
+    "price": 4.55,
     "unit": "",
     "search_term": "salmón fresco"
   },
@@ -4518,13 +4525,6 @@
     "store": "Mercadona",
     "product": "Comida perro con salmón fresco, frutas y verduras adulto Supreme Compy",
     "price": 6.0,
-    "unit": "",
-    "search_term": "salmón fresco"
-  },
-  {
-    "store": "Lidl",
-    "product": "Pavo relleno",
-    "price": 6.99,
     "unit": "",
     "search_term": "salmón fresco"
   },
@@ -4557,9 +4557,9 @@
     "search_term": "salmón fresco"
   },
   {
-    "store": "Ahorramas",
-    "product": "Tomate frito origen nacional sin gluten Alipende 550g",
-    "price": 0.88,
+    "store": "Lidl",
+    "product": "Tomate frito",
+    "price": 0.99,
     "unit": "",
     "search_term": "tomate frito"
   },
@@ -4592,13 +4592,6 @@
     "search_term": "tomate frito"
   },
   {
-    "store": "Bonarea",
-    "product": "Tomate cherry",
-    "price": 1.59,
-    "unit": "",
-    "search_term": "tomate frito"
-  },
-  {
     "store": "Aldi",
     "product": "Tomate frito ecológico",
     "price": 1.59,
@@ -4614,8 +4607,8 @@
   },
   {
     "store": "Lidl",
-    "product": "Tomate cherry",
-    "price": 1.95,
+    "product": "Tomate para untar",
+    "price": 1.99,
     "unit": "",
     "search_term": "tomate frito"
   },
@@ -4627,23 +4620,30 @@
     "search_term": "tomate frito"
   },
   {
-    "store": "Lidl",
-    "product": "Tomate cherry rama",
-    "price": 2.75,
+    "store": "Ahorramas",
+    "product": "Tomate frito sin gluten Orlando pack-3 con abre facil",
+    "price": 2.89,
+    "unit": "",
+    "search_term": "tomate frito"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Tomate rama",
+    "price": 3.02,
     "unit": "",
     "search_term": "tomate frito"
   },
   {
     "store": "Bonarea",
     "product": "Tomate maduro",
-    "price": 3.52,
+    "price": 3.49,
     "unit": "",
     "search_term": "tomate frito"
   },
   {
     "store": "Bonarea",
     "product": "Tomate verde",
-    "price": 3.79,
+    "price": 3.68,
     "unit": "",
     "search_term": "tomate frito"
   },
@@ -4663,8 +4663,8 @@
   },
   {
     "store": "Bonarea",
-    "product": "Tomate entero pelado primera",
-    "price": 0.75,
+    "product": "Tomate natural triturado",
+    "price": 0.55,
     "unit": "",
     "search_term": "tomates"
   },
@@ -4699,14 +4699,21 @@
   {
     "store": "Carrefour",
     "product": "Tomate pera Carrefour 1 kg aprox",
-    "price": 2.15,
+    "price": 2.09,
+    "unit": "",
+    "search_term": "tomates"
+  },
+  {
+    "store": "Ahorramas",
+    "product": "Tomate rojo rama",
+    "price": 2.19,
     "unit": "",
     "search_term": "tomates"
   },
   {
     "store": "Mercadona",
     "product": "Tomates pera",
-    "price": 2.55,
+    "price": 2.33,
     "unit": "",
     "search_term": "tomates"
   },
@@ -4714,13 +4721,6 @@
     "store": "Carrefour",
     "product": "Tomate rama Carrefour 1 kg aprox",
     "price": 2.65,
-    "unit": "",
-    "search_term": "tomates"
-  },
-  {
-    "store": "Ahorramas",
-    "product": "Tomate rojo rama",
-    "price": 2.69,
     "unit": "",
     "search_term": "tomates"
   },
@@ -4760,6 +4760,13 @@
     "search_term": "vino tinto"
   },
   {
+    "store": "Carrefour",
+    "product": "Vino tinto tempranillo Viña Lobón D.O. Mancha 75 cl.",
+    "price": 1.35,
+    "unit": "",
+    "search_term": "vino tinto"
+  },
+  {
     "store": "Bonarea",
     "product": "Vino tinto Syrah",
     "price": 1.6,
@@ -4770,20 +4777,6 @@
     "store": "Aldi",
     "product": "Vino tinto crianza DOP La Mancha",
     "price": 1.69,
-    "unit": "",
-    "search_term": "vino tinto"
-  },
-  {
-    "store": "Mercadona",
-    "product": "Vino tinto tempranillo syrah suave Caperucita tinta Torre Oria",
-    "price": 1.85,
-    "unit": "",
-    "search_term": "vino tinto"
-  },
-  {
-    "store": "Lidl",
-    "product": "Vino tinto reserva D.O. Rioja",
-    "price": 1.9,
     "unit": "",
     "search_term": "vino tinto"
   },
@@ -4802,30 +4795,9 @@
     "search_term": "vino tinto"
   },
   {
-    "store": "Carrefour",
-    "product": "Vino tinto joven Puerta de Hierro D.O. Vinos Madrid 75 cl.",
-    "price": 2.99,
-    "unit": "",
-    "search_term": "vino tinto"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Vino tinto joven Puerta de Alcalá D.O. Vinos de Madrid 75 cl.",
-    "price": 3.45,
-    "unit": "",
-    "search_term": "vino tinto"
-  },
-  {
     "store": "Ahorramas",
     "product": "Vino tinto tempranillo Tamarón 75cl",
     "price": 3.49,
-    "unit": "",
-    "search_term": "vino tinto"
-  },
-  {
-    "store": "Lidl",
-    "product": "Vino tinto crianza D.O. Ribera del Duero",
-    "price": 3.5,
     "unit": "",
     "search_term": "vino tinto"
   },
@@ -4844,16 +4816,23 @@
     "search_term": "vino tinto"
   },
   {
-    "store": "Bonarea",
-    "product": "Vino tinto roble Gran Closa DO Ribera del Duero",
-    "price": 4.95,
+    "store": "Carrefour",
+    "product": "Vino tinto crianza Bardesano D.O.Ca. Rioja 75 cl.",
+    "price": 4.85,
     "unit": "",
     "search_term": "vino tinto"
   },
   {
     "store": "Carrefour",
-    "product": "Vino tinto crianza tempranillo Puerta de Alcalá D.O. Vinos de Madrid 75 cl.",
-    "price": 5.09,
+    "product": "Vino tinto crianza Carrizal D.O.Ca Rioja 75 cl.",
+    "price": 4.85,
+    "unit": "",
+    "search_term": "vino tinto"
+  },
+  {
+    "store": "Bonarea",
+    "product": "Vino tinto roble Gran Closa DO Ribera del Duero",
+    "price": 4.95,
     "unit": "",
     "search_term": "vino tinto"
   },
@@ -4865,9 +4844,30 @@
     "search_term": "vino tinto"
   },
   {
+    "store": "Mercadona",
+    "product": "Vino tinto crianza Cune DO Rioja",
+    "price": 6.95,
+    "unit": "",
+    "search_term": "vino tinto"
+  },
+  {
     "store": "Lidl",
-    "product": "Vino tinto crianza D.O.Ca. Rioja",
-    "price": 6.99,
+    "product": "Copas de vino prémium / Vasos de agua prémium",
+    "price": 7.99,
+    "unit": "",
+    "search_term": "vino tinto"
+  },
+  {
+    "store": "Lidl",
+    "product": "Copas de cava / Copas de vino blanco / Vasos de agua / Copas de vino tinto, lote de 6",
+    "price": 9.49,
+    "unit": "",
+    "search_term": "vino tinto"
+  },
+  {
+    "store": "Lidl",
+    "product": "Copas de vino tinto, 6 unidades.",
+    "price": 9.99,
     "unit": "",
     "search_term": "vino tinto"
   },
@@ -4949,9 +4949,16 @@
     "search_term": "yogur natural"
   },
   {
-    "store": "Bonarea",
-    "product": "Yogur natural la Fageda paq. 4 u. de 125 gr",
-    "price": 1.88,
+    "store": "Lidl",
+    "product": "Queso para untar ",
+    "price": 1.8,
+    "unit": "",
+    "search_term": "yogur natural"
+  },
+  {
+    "store": "Lidl",
+    "product": "Almendra natural",
+    "price": 1.85,
     "unit": "",
     "search_term": "yogur natural"
   },
@@ -4984,23 +4991,23 @@
     "search_term": "yogur natural"
   },
   {
-    "store": "Lidl",
-    "product": "Hamburguesa ecológica",
-    "price": 2.99,
+    "store": "Bonarea",
+    "product": "Yogur natural cremoso sin lactosa la Fageda paq. de 4 u. de 125gr",
+    "price": 2.25,
     "unit": "",
     "search_term": "yogur natural"
   },
   {
     "store": "Bonpreu",
     "product": "LA FAGEDA Iogurt grec de mango i préssec",
-    "price": 2.99,
+    "price": 3.15,
     "unit": "",
     "search_term": "yogur natural"
   },
   {
     "store": "Bonpreu",
     "product": "LA FAGEDA Iogurt grec de stracciatella",
-    "price": 2.99,
+    "price": 3.15,
     "unit": "",
     "search_term": "yogur natural"
   },
@@ -5010,6 +5017,13 @@
     "price": 26.99,
     "unit": "",
     "search_term": "yogur natural"
+  },
+  {
+    "store": "Lidl",
+    "product": "Bocaditos en salsa para perro mini",
+    "price": 0.69,
+    "unit": "",
+    "search_term": "zanahorias"
   },
   {
     "store": "Carrefour",
@@ -5022,13 +5036,6 @@
     "store": "Ahorramas",
     "product": "Zanahoria 500g",
     "price": 0.79,
-    "unit": "",
-    "search_term": "zanahorias"
-  },
-  {
-    "store": "Aldi",
-    "product": "Zanahoria",
-    "price": 0.89,
     "unit": "",
     "search_term": "zanahorias"
   },
@@ -5050,13 +5057,6 @@
     "store": "Mercadona",
     "product": "Zanahoria rallada lavada",
     "price": 1.0,
-    "unit": "",
-    "search_term": "zanahorias"
-  },
-  {
-    "store": "Lidl",
-    "product": "Zanahoria 1 kg",
-    "price": 1.09,
     "unit": "",
     "search_term": "zanahorias"
   },
@@ -5083,8 +5083,8 @@
   },
   {
     "store": "Lidl",
-    "product": "Postre",
-    "price": 1.35,
+    "product": "Zanahoria ecológica",
+    "price": 1.55,
     "unit": "",
     "search_term": "zanahorias"
   },
@@ -5112,7 +5112,7 @@
   {
     "store": "Bonarea",
     "product": "Bizcocho de zanahoria y nueces",
-    "price": 3.15,
+    "price": 3.2,
     "unit": "",
     "search_term": "zanahorias"
   },
@@ -5120,6 +5120,20 @@
     "store": "Bonarea",
     "product": "Néctar de naranja Granini",
     "price": 1.4,
+    "unit": "",
+    "search_term": "zumo de naranja"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Zumo de naranja Carrefour Extra exprimido con pulpa brik 1 l.",
+    "price": 1.79,
+    "unit": "",
+    "search_term": "zumo de naranja"
+  },
+  {
+    "store": "Carrefour",
+    "product": "Zumo de naranja Carrefour brik 1 l.",
+    "price": 1.79,
     "unit": "",
     "search_term": "zumo de naranja"
   },
@@ -5173,20 +5187,6 @@
     "search_term": "zumo de naranja"
   },
   {
-    "store": "Lidl",
-    "product": "Mandarina nacional con hoja",
-    "price": 3.35,
-    "unit": "",
-    "search_term": "zumo de naranja"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Zumo de naranja recién exprimido Carrefour 500 ml",
-    "price": 3.95,
-    "unit": "",
-    "search_term": "zumo de naranja"
-  },
-  {
     "store": "Ahorramas",
     "product": "Zumo de naranja exprimido natural botella 0,5l",
     "price": 3.95,
@@ -5197,13 +5197,6 @@
     "store": "Mercadona",
     "product": "Zumo de naranja recién exprimido Hacendado",
     "price": 4.95,
-    "unit": "",
-    "search_term": "zumo de naranja"
-  },
-  {
-    "store": "Carrefour",
-    "product": "Zumo de naranja recién exprimido Carrefour 1 l",
-    "price": 5.95,
     "unit": "",
     "search_term": "zumo de naranja"
   },
